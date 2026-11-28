@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Arabic Braille Studio</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.65;
+      color: #1f2937;
+    }
+    h1 { color: #062b1a; border-bottom: 2px solid #d4af37; padding-bottom: 10px; }
+    h2 { color: #0b3d26; margin-top: 28px; }
+    code { background: #f3f4f6; padding: 2px 6px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <h1>Privacy Policy – Arabic Braille Studio</h1>
+  <p><strong>Effective Date:</strong> November 28, 2026<br />
+     <strong>App Name:</strong> Arabic Braille Studio<br />
+     <strong>Package Name:</strong> <code>com.arabicbraillestudio.app</code><br />
+     <strong>Developer / Contact:</strong> Muhammad Farooq (<code>farooq.vi.edu@gmail.com</code>)</p>
+
+  <h2>1. Overview</h2>
+  <p>Arabic Braille Studio is an educational and assistive application designed to help students, teachers, and families learn, read, write, and translate Arabic and Quranic Braille. We prioritize user privacy and build our core learning tools to operate offline-first.</p>
+
+  <h2>2. Local Data Storage (Offline-First)</h2>
+  <p>By default, all user-created data stays locally on your device, including:</p>
+  <ul>
+    <li>Saved and edited Arabic-to-Braille translations and history</li>
+    <li>Bookmarks, Slate &amp; Stylus practice progress, and quiz results</li>
+    <li>Display and accessibility preferences (theme, font size, spacing, language, and audio settings)</li>
+  </ul>
+  <p>You can delete all locally stored data at any time from within the app's Settings menu or by uninstalling the app.</p>
+
+  <h2>3. File Exports (.BRF and .PDF)</h2>
+  <p>Braille Ready Format (<code>.BRF</code>) and vector <code>.PDF</code> files are generated locally on your device and saved or shared using standard Android scoped storage and FileProvider only when you tap Export or Share. No broad external storage permissions are requested.</p>
+
+  <h2>4. Device Permissions &amp; Optional Features</h2>
+  <ul>
+    <li><strong>Text-to-Speech (TTS):</strong> Uses your device's built-in speech engine to read text and Braille cues without transmitting your text to external voice servers.</li>
+    <li><strong>Camera (Optional):</strong> Used only if you open the Braille Page Scanner. When optional cloud OCR refinement is triggered, the captured image is transmitted securely over HTTPS solely for immediate Braille recognition and is not retained.</li>
+    <li><strong>Bluetooth / USB (Optional):</strong> Used strictly when you connect a refreshable hardware Braille display (<code>BLUETOOTH_SCAN</code> uses <code>neverForLocation</code>; no location data is collected).</li>
+    <li><strong>Notifications (Optional):</strong> Used only if you enable local daily Braille practice reminders.</li>
+  </ul>
+
+  <h2>5. Child-Safe Advertising (Google AdMob)</h2>
+  <p>Arabic Braille Studio uses Google AdMob (<code>com.google.android.gms:play-services-ads</code>) configured for child-directed and general-audience (G-rated) educational compliance:</p>
+  <ul>
+    <li>The Android Advertising ID permission (<code>com.google.android.gms.permission.AD_ID</code>) is removed from the app manifest.</li>
+    <li>Ads are requested as non-personalized, child-safe ads.</li>
+    <li>Google AdMob may automatically process basic technical and network signals (such as IP-derived approximate region, ad interactions, and crash/diagnostic metrics) strictly to deliver G-rated ads and prevent invalid traffic.</li>
+  </ul>
+
+  <h2>6. Optional Cloud Backup &amp; Account Deletion</h2>
+  <p>If you choose to sign in via Firebase Authentication (Google or Facebook) to back up and sync your saved translations and settings across devices, your synced data is stored securely in Google Cloud Firestore. You may sign out, clear local data inside the app, or request deletion of any cloud-synced account data at any time by emailing <strong>farooq.vi.edu@gmail.com</strong>.</p>
+
+  <h2>7. Contact Us</h2>
+  <p>If you have any questions about this Privacy Policy or your data, contact Muhammad Farooq at <strong>farooq.vi.edu@gmail.com</strong>.</p>
+</body>
+</html>
